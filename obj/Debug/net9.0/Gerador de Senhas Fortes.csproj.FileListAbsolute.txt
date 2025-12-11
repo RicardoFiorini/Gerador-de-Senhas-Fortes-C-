@@ -1,0 +1,36 @@
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\Gerador de Senhas Fortes.exe
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\Gerador de Senhas Fortes.deps.json
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\Gerador de Senhas Fortes.runtimeconfig.json
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\Gerador de Senhas Fortes.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\Gerador de Senhas Fortes.pdb
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\TextCopy.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.csproj.AssemblyReference.cache
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.AssemblyInfoInputs.cache
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.AssemblyInfo.cs
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.csproj.CoreCompileInputs.cache
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador .F887E02F.Up2Date
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\refint\Gerador de Senhas Fortes.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.pdb
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.genruntimeconfig.cache
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\ref\Gerador de Senhas Fortes.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\Gerador de Senhas Fortes.exe
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\Gerador de Senhas Fortes.deps.json
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\Gerador de Senhas Fortes.runtimeconfig.json
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\Gerador de Senhas Fortes.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\Gerador de Senhas Fortes.pdb
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\bin\Debug\net9.0\TextCopy.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.csproj.AssemblyReference.cache
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.AssemblyInfoInputs.cache
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.AssemblyInfo.cs
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.csproj.CoreCompileInputs.cache
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador .F887E02F.Up2Date
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\refint\Gerador de Senhas Fortes.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.pdb
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\Gerador de Senhas Fortes.genruntimeconfig.cache
+C:\Users\Ricardo\Desktop\Coisas\projetos\Programação\C#\Gerador de Senhas Fortes\obj\Debug\net9.0\ref\Gerador de Senhas Fortes.dll
